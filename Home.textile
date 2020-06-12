@@ -1,7 +1,7 @@
 This code demonstrates how to use the Hid Library with an HHP IT4600 Scanner.
 
 ```c#
-using HIDLibrary;
+using HidLibrary;
 using System.Diagnostics;
 using System.Threading;
 
